@@ -1,0 +1,28 @@
+{
+  "repo": "Constellation25/c25-monorepo",
+  "stack": [
+    ".json(8410)",
+    ".js(4165)",
+    ".ts(1430)",
+    ".py(469)",
+    ".html(291)"
+  ],
+  "what_it_does": "Sovereign AIOS Node** \u2022 `Constellation25/c25-monorepo` \u2022 License: `Apache-2.0",
+  "file_count": 15676,
+  "vercel_url": "https://c25-monorepo.vercel.app",
+  "total_recall_matches": [
+    "recovered://ALL-FILES/termux_home/c25-monorepo/README.md",
+    "recovered://ALL-FILES/termux_home/c25-monorepo/apps/agentik/README.c25.md",
+    "recovered://ALL-FILES/termux_home/c25-monorepo/apps/agentik/README.md",
+    "recovered://ALL-FILES/termux_home/c25-monorepo/apps/agentik/docs/README.md",
+    "recovered://ALL-FILES/termux_home/c25-monorepo/apps/agentik/docs/deployment.md",
+    "recovered://ALL-FILES/termux_home/c25-monorepo/apps/aikre8tive/README.c25.md",
+    "recovered://ALL-FILES/termux_home/c25-monorepo/apps/aikre8tive/README.md",
+    "recovered://ALL-FILES/termux_home/c25-monorepo/apps/aikre8tive/ai-kre8tive-stargate/README.md",
+    "recovered://ALL-FILES/termux_home/c25-monorepo/apps/aikre8tive/docs/sovereign_manifesto.md",
+    "recovered://ALL-FILES/termux_home/c25-monorepo/apps/aikre8tive/logs/echo_mimic_report.md",
+    "recovered://ALL-FILES/termux_home/c25-monorepo/apps/aikre8tive/logs/sovereign_broadcast_payload.md",
+    "recovered://ALL-FILES/termux_home/c25-monorepo/apps/aikre8tive/platform/PlanetaryAgentsDeployment/README.md"
+  ],
+  "synced_at": "2026-12-21T21:00:05.505727"
+}
